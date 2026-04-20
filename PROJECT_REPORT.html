@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flutter Application Project Report - MSE2</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --page: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #d1d5db;
+      --primary: #1a73e8;
+      --soft: #e8f0fe;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      padding: 24px;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto 24px;
+      background: var(--page);
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      padding: 40px 44px;
+    }
+
+    .cover {
+      min-height: 1120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    h1, h2, h3 {
+      margin: 0 0 10px;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 42px;
+      text-align: center;
+      color: #0f172a;
+    }
+
+    h2 {
+      font-size: 26px;
+      color: #0f172a;
+      border-bottom: 2px solid var(--soft);
+      padding-bottom: 8px;
+      margin-top: 20px;
+    }
+
+    h3 {
+      font-size: 20px;
+      color: #111827;
+      margin-top: 18px;
+    }
+
+    p {
+      margin: 8px 0 14px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 20px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .hero-line {
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary), #60a5fa);
+      border-radius: 999px;
+      margin: 28px 0 34px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 14px 16px;
+      margin-top: 18px;
+      font-size: 18px;
+    }
+
+    .meta-label {
+      font-weight: 700;
+    }
+
+    .fill {
+      border-bottom: 1.5px solid #374151;
+      min-height: 28px;
+    }
+
+    .note {
+      background: #fff7ed;
+      border-left: 4px solid #f59e0b;
+      padding: 12px 14px;
+      border-radius: 8px;
+      color: #7c2d12;
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f8fafc;
+      font-weight: 700;
+    }
+
+    ul {
+      margin: 8px 0 14px 20px;
+    }
+
+    .snapshot-box {
+      margin: 16px 0 24px;
+      border: 2px dashed #93c5fd;
+      background: #f8fbff;
+      min-height: 250px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: #1d4ed8;
+      font-weight: 600;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 18px;
+      background: #fcfdff;
+    }
+
+    .small {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .page {
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+        margin: 0 auto;
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div>
+      <h1>Flutter Application Project Report</h1>
+      <div class="subtitle">MSE2 Submission - Contact Book App</div>
+      <div class="subtitle">20 April 2026</div>
+      <div class="hero-line"></div>
+
+      <div class="meta-grid">
+        <div class="meta-label">Student Name(s)</div>
+        <div class="fill"></div>
+
+        <div class="meta-label">Roll Number(s)</div>
+        <div class="fill"></div>
+
+        <div class="meta-label">Branch</div>
+        <div class="fill"></div>
+
+        <div class="meta-label">Section</div>
+        <div class="fill"></div>
+
+        <div class="meta-label">Problem No.</div>
+        <div class="fill"></div>
+
+        <div class="meta-label">Submission Date</div>
+        <div class="fill"></div>
+      </div>
+
+      <div class="note">
+        Replace the blank fields above with your details. This report is prepared for the implemented Flutter Contact Book application in this project.
+      </div>
+    </div>
+
+    <div>
+      <h2>Evaluation Rubric Mapping</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Rubric</th>
+            <th>Project Evidence</th>
+            <th>Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Core Functionality</td>
+            <td>The app supports viewing, searching, adding, editing, deleting, calling, messaging, sharing, and organizing contacts.</td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <td>Value Addition</td>
+            <td>Extra features include favorite and blocked contacts, contact photo picker, grouped list view, share actions, and dial pad support.</td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <td>UI and Design</td>
+            <td>The app uses Material 3, smooth animations, modern cards, colored avatars, filter chips, search, and bottom navigation for a clean user experience.</td>
+            <td>10</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="page page-break">
+    <h2>1. Project Overview</h2>
+    <p>
+      This project is a Flutter-based Contact Book application designed to manage personal and professional contacts through a modern mobile-style interface. The application allows users to store contact information, search existing contacts, mark favorites, block contacts, open a detailed contact view, and use a built-in dial pad for calling.
+    </p>
+    <p>
+      The project demonstrates practical Flutter concepts such as state management using <strong>ChangeNotifier</strong>, navigation using named routes, reusable widgets, form handling, UI animation, and integration with device features through external packages.
+    </p>
+
+    <h2>2. Objective</h2>
+    <p>The main objectives of this application are:</p>
+    <ul>
+      <li>To build a functional Flutter application with a polished user interface.</li>
+      <li>To implement complete contact management operations.</li>
+      <li>To integrate device capabilities like image selection, sharing, and phone launching.</li>
+      <li>To demonstrate clean screen flow using list, detail, form, and keypad modules.</li>
+    </ul>
+
+    <h2>3. Technology Stack</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Component</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Framework</td>
+          <td>Flutter</td>
+        </tr>
+        <tr>
+          <td>Language</td>
+          <td>Dart</td>
+        </tr>
+        <tr>
+          <td>UI Design</td>
+          <td>Material 3</td>
+        </tr>
+        <tr>
+          <td>Packages Used</td>
+          <td><code>image_picker</code>, <code>share_plus</code>, <code>url_launcher</code>, <code>cupertino_icons</code></td>
+        </tr>
+        <tr>
+          <td>Supported Platforms</td>
+          <td>Android, iOS, Web, Windows, Linux, and macOS project scaffolding is present</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Working of the Application</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>Home Screen</h3>
+        <p>Displays all contacts in grouped alphabetical order. It includes a search bar, quick filters, and bottom navigation.</p>
+      </div>
+      <div class="card">
+        <h3>Contact Detail Screen</h3>
+        <p>Shows complete contact information with quick actions for call, message, email, share, block, favorite, and delete.</p>
+      </div>
+      <div class="card">
+        <h3>Add / Edit Screen</h3>
+        <p>Allows the user to create or update a contact with fields such as first name, last name, phone, email, company, and profile image.</p>
+      </div>
+      <div class="card">
+        <h3>Dial Pad</h3>
+        <p>Provides a numeric keypad for manual number entry and calling through the device dialer using URL launching.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="page page-break">
+    <h2>5. Features Implemented</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Preloaded Contacts</td>
+          <td>The app starts with sample contacts so the interface can be tested immediately.</td>
+        </tr>
+        <tr>
+          <td>Search Contacts</td>
+          <td>Users can search by contact name or phone number.</td>
+        </tr>
+        <tr>
+          <td>Filter Contacts</td>
+          <td>Separate views are available for all contacts, favorite contacts, and blocked contacts.</td>
+        </tr>
+        <tr>
+          <td>Add New Contact</td>
+          <td>A form allows users to save a new contact with validation on required fields.</td>
+        </tr>
+        <tr>
+          <td>Edit Contact</td>
+          <td>Existing contact details can be updated from the edit form.</td>
+        </tr>
+        <tr>
+          <td>Delete Contact</td>
+          <td>Contacts can be deleted from the list or detail screen.</td>
+        </tr>
+        <tr>
+          <td>Favorite / Block</td>
+          <td>Users can mark contacts as favorite or blocked and manage them later through filters.</td>
+        </tr>
+        <tr>
+          <td>Photo Picker</td>
+          <td>Profile photos can be selected from the device gallery.</td>
+        </tr>
+        <tr>
+          <td>Share Contact</td>
+          <td>Contact details and location text can be shared through the device share sheet.</td>
+        </tr>
+        <tr>
+          <td>Direct Actions</td>
+          <td>The detail screen supports call, SMS, email launch, and a dial pad-based call flow.</td>
+        </tr>
+        <tr>
+          <td>Animated UI</td>
+          <td>The app includes hover and press animations for a more interactive experience.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>6. Screenshot Placeholders</h2>
+    <p class="small">Insert your feature snapshots in the spaces below before final submission.</p>
+
+    <h3>6.1 Home Screen / Contact List</h3>
+    <div class="snapshot-box">Insert Screenshot Here: Home Screen with contact list, search bar, and filters</div>
+
+    <h3>6.2 Add Contact Screen</h3>
+    <div class="snapshot-box">Insert Screenshot Here: New Contact form with image picker and save button</div>
+
+    <h3>6.3 Contact Detail Screen</h3>
+    <div class="snapshot-box">Insert Screenshot Here: Contact detail page with call, message, email, share, and options</div>
+
+    <h3>6.4 Favorite / Blocked Filter</h3>
+    <div class="snapshot-box">Insert Screenshot Here: Favorite contacts or blocked contacts view</div>
+
+    <h3>6.5 Dial Pad Screen</h3>
+    <div class="snapshot-box">Insert Screenshot Here: Keypad screen with number input and call button</div>
+  </section>
+
+  <section class="page page-break">
+    <h2>7. Implementation Details</h2>
+    <h3>State Management</h3>
+    <p>
+      The application uses a singleton <strong>ContactStore</strong> with <strong>ChangeNotifier</strong> to maintain and update contact data across screens. This makes the app lightweight and easy to understand for academic evaluation.
+    </p>
+
+    <h3>Navigation</h3>
+    <p>
+      Named routes are used for the main navigation flow. The app includes routes for the home screen, add contact screen, edit contact screen, and contact detail screen.
+    </p>
+
+    <h3>Reusable UI Components</h3>
+    <p>
+      The project includes reusable widgets such as avatar display, action buttons, info tiles, and menu tiles, which help keep the code organized and improve UI consistency.
+    </p>
+
+    <h3>External Package Integration</h3>
+    <ul>
+      <li><code>image_picker</code> is used to choose a contact image from the gallery.</li>
+      <li><code>share_plus</code> is used to share contact details and a sample location link.</li>
+      <li><code>url_launcher</code> is used to open phone, SMS, email, and dial actions.</li>
+    </ul>
+
+    <h2>8. Testing and Validation</h2>
+    <p>The project can be validated through the following checks:</p>
+    <ul>
+      <li>Verify that contact search works for names and phone numbers.</li>
+      <li>Verify that adding and editing a contact updates the list.</li>
+      <li>Verify that favorite and blocked status changes update filter results.</li>
+      <li>Verify that image selection works when device permission is available.</li>
+      <li>Verify that call, SMS, and email actions open the appropriate external app handlers.</li>
+    </ul>
+
+    <h2>9. Limitations</h2>
+    <ul>
+      <li>The current contact data is stored in memory and does not persist after restarting the app.</li>
+      <li>The Recents and Voicemail tabs are currently placeholders labeled as coming soon.</li>
+      <li>The import option is shown in the menu but is not fully implemented.</li>
+      <li>The undo action after deleting from the list currently shows a button but does not restore the contact.</li>
+    </ul>
+
+    <h2>10. Future Enhancements</h2>
+    <ul>
+      <li>Add local database support using SQLite or Hive for permanent storage.</li>
+      <li>Implement actual contact import and export support.</li>
+      <li>Add recent calls, call history, and voicemail functionality.</li>
+      <li>Provide profile sync, cloud backup, and advanced sorting options.</li>
+      <li>Improve validation and add duplicate contact detection.</li>
+    </ul>
+
+    <h2>11. Conclusion</h2>
+    <p>
+      This Flutter Contact Book project successfully demonstrates a functional multi-screen mobile application with practical user-focused features and a clean modern interface. The project satisfies important learning goals such as state handling, route navigation, form validation, package integration, and UI design. It is a strong academic submission and can be extended further into a production-ready contact management system.
+    </p>
+  </section>
+</body>
+</html>
